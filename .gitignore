@@ -1,0 +1,26 @@
+# Google Sheets credentials
+credentials.json
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+venv_new/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project files
+users_data.json
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
